@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOOBONE · 트롬본 연주자 유승민</title>
+<meta name="description" content="트롬본 연주자 유승민의 소개, 레퍼토리와 공연 소식">
+<meta property="og:title" content="YOOBONE · 트롬본 연주자 유승민">
+<meta property="og:description" content="트롬본 연주자 유승민의 소개, 레퍼토리와 공연 소식">
+<meta property="og:image" content="images/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+*{box-sizing:border-box}
+:root{--gray:#f5f5f7;--muted:#606064;--gold:#886119;--bar:72px;--space:clamp(96px,11vw,180px);scroll-padding-top:var(--bar);scroll-behavior:smooth}
+body{margin:0;color:#1d1d1f;background:white;font: 17px/1.6 "Pretendard Variable",-apple-system,system-ui,sans-serif;letter-spacing:-.02em;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p,dl,dd{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid #b8892f;outline-offset:4px}
+.skip{position:fixed;top:-100px;left:10px;padding:10px;background:white;z-index:10}
+.skip:focus{top:10px}
+.wrap{width:min(86%,1160px);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);transition:background .3s,color .3s}
+header.dark{background:#080809ed;color:white}
+.bar,nav,footer .wrap,.actions{display:flex;align-items:center;justify-content:space-between}
+.bar{height:var(--bar)}
+.brand{font-weight:800;font-size:21px;letter-spacing:-.04em}
+.brand span,.dark [aria-current],.hero .label{color:#dbb36a}
+nav{gap:clamp(18px,3vw,46px);font-size:13px;font-weight:650}
+nav a{padding:10px 0}
+[aria-current],nav a:hover,.link,.label{color:var(--gold)}
+.dark nav a:hover{color:#dbb36a}
+#toggle{display:none}
+.hero{background:#070708;color:white;position:relative;isolation:isolate}
+.hero .wrap{min-height:clamp(630px,60vw,960px);display:flex;flex-direction:column;justify-content:center;padding-block:64px}
+.portrait{position:absolute;inset:0 0 0 auto;width:53%;z-index:-1}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+.portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070708,transparent 36%),linear-gradient(0deg,#070708,transparent 20%)}
+.label{font-size:16px;font-weight:700}
+.hero .label{font-size:clamp(18px,1.6vw,24px)}
+h1,h2,h3{letter-spacing:-.04em;font-weight:780;line-height:1.08}
+h1{font-size:min(8.8vw,132px);line-height:.94;margin:22px 0 30px}
+h1 span{display:block}
+.name{font-size:clamp(22px,2vw,32px);font-weight:650}
+.name{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+.name a{font-size:16px;text-decoration:underline;text-underline-offset:4px}
+#contact .muted,#photos button{text-wrap:balance}
+.tag{color:#c4c4c9;margin-top:6px;font-size:clamp(16px,1.35vw,21px)}
+.highlights{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;max-width:56%;font-size:14px;font-weight:600;color:#ebcb90}
+.highlights span{padding:5px 12px;border:1px solid #dbb36a59;background:#dbb36a12;border-radius:24px}
+@media(max-width:740px){.highlights{max-width:100%;gap:6px;font-size:13px}}
+.actions{flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:36px}
+.pill{display:inline-flex;align-items:center;justify-content:center;padding:14px 25px;border-radius:99px;font-size:16px;font-weight:650;color:white;background:#1d1d1f;transition:transform .25s}
+.hero .pill{background:white;color:#111}
+.hero .outline{border:1px solid #ffffff80;color:white;background:#0003}
+.pill:hover{transform:translateY(-3px)}
+.section{padding-block:var(--space)}
+.stage{position:relative;overflow:hidden;background:black;color:white;height:100vh;min-height:600px;touch-action:pan-y pinch-zoom;outline-offset:-4px}
+.stage-slide,.stage-photo,.stage-back{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.stage-slide{display:flex;flex-direction:column;justify-content:flex-end;background:black;transform:translateX(100%)}
+.stage-photo,.stage-back{object-fit:cover;object-position:center 53%}
+.stage-back{filter:blur(40px) brightness(.45);transform:scale(1.18)}
+.stage-slide:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.stage-poster{position:absolute;z-index:1;right:8%;top:50%;transform:translateY(-50%);width:43%;height:80%;display:grid;grid-template:100% / 100%;place-items:center}
+.stage-poster img{max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;border-radius:12px;box-shadow:0 18px 55px #0008}
+.stage .wrap{position:relative;z-index:1;margin-block:0;padding-bottom:clamp(90px,12vh,150px)}
+.stage-poster+.wrap{padding-right:43%}
+.stage-controls,.stage-dots{display:flex;align-items:center;justify-content:center}
+.stage-controls{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);gap:18px}
+.stage-arrow{width:44px;height:44px;border:1px solid #ffffff80;border-radius:50%;background:#0003;font:26px/1 system-ui}
+.stage-arrow:hover{background:#fff3}
+#stage-play{font-size:15px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.stage-dots button{padding:16px 6px}
+.stage-dots button{position:relative}
+.stage-dots button:before{content:"";display:block;width:8px;height:8px;border-radius:8px;background:#fff6}
+.stage-dots [aria-current]:before{width:32px}
+.stage-dots [aria-current] span{position:absolute;inset:16px 6px;background:white;border-radius:8px;transform-origin:left}
+@media(prefers-reduced-motion:no-preference){
+.stage-slide[aria-hidden="false"] .stage-photo{animation:stageZoom 5s ease-out both}
+@keyframes stageZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
+}
+.stage .label{font-size:14px;color:#dbb36a}
+.stage h2{font-size:clamp(48px,4.5vw,64px);margin:10px 0 6px}
+.stage h2+p{color:rgb(255 255 255 / 70%);font-size:clamp(17px,1.6vw,24px)}
+.muted,footer{color:var(--muted)}
+.bio{background:var(--gray)}
+footer{background:#0b0b0c;color:rgb(255 255 255 / 55%);border-top:1px solid rgb(255 255 255 / 8%)}
+h2{font-size:clamp(42px,5.6vw,88px);margin:14px 0 56px}
+.bio h2 small{font-size:clamp(16px,1.6vw,24px);font-weight:500;color:var(--muted);letter-spacing:normal}
+.bio dl>div{display:grid;grid-template-columns:24% 1fr;align-items:baseline;gap:14px;padding:24px 0;border-top:1px solid #d2d2d7;font-size:clamp(16px,1.4vw,21px)}
+.bio dt{display:flex;align-items:center;gap:10px;font-weight:750;font-size:clamp(18px,1.65vw,24px)}
+.bio dt:before{content:"";width:18px;height:2px;background:var(--gold)}
+.bio dd{min-width:0}
+@media(min-width:1100px){
+  #biography{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%}
+  #biography>div{grid-template-columns:1fr;align-content:start;gap:18px;padding:30px 0 40px;font-size:18px}
+  #biography>div:last-child:nth-child(odd){grid-column:1/-1}
+}
+.bio ul{list-style:none;margin:0;padding:0}
+.bio li+li{margin-top:10px}
+.bio .dated{display:grid;grid-template-columns:7.5ch minmax(0,1fr);gap:12px}
+.bio .date{font-weight:600;letter-spacing:0;color:var(--muted);font-variant-numeric:tabular-nums;text-align:left}
+.bio .prize{margin-left:1em}
+.row{border-top:1px solid #d6d6da;display:grid;align-items:baseline;padding:22px 0;gap:16px}
+.row{grid-template-columns:32% 1fr auto;font-size:clamp(17px,1.55vw,23px)}
+.row small{display:block;color:var(--muted);font-size:16px;margin-top:4px}
+#works{border-bottom:1px solid #d6d6da}
+.link{display:inline-block;margin-top:32px;font-weight:650}
+.link:hover,footer a:hover{text-decoration:underline}
+.featured{margin:48px 0 56px}
+#featured-play,.featured iframe{position:relative;display:block;width:100%;padding:0;border:0;border-radius:24px;overflow:hidden;background:#000;aspect-ratio:720/354}
+#featured-play img{width:100%;height:100%;object-fit:cover;transition:transform .5s,opacity .3s;opacity:.88}
+#featured-play:hover img{transform:scale(1.02);opacity:1}
+.play-icon{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgb(255 255 255 / 92%);box-shadow:0 8px 30px rgb(0 0 0 / 30%)}
+.play-icon:after{content:"";position:absolute;left:34px;top:26px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent #111}
+.featured figcaption{margin-top:18px;display:grid;gap:4px}
+.featured figcaption b{font-size:clamp(18px,1.6vw,22px)}
+.featured figcaption small{color:var(--muted);font-size:15px}
+.video-links{display:flex;flex-wrap:wrap;gap:0 28px}
+#contact{text-align:center;background:#0b0b0c;color:white}
+#contact .label{color:#dbb36a}
+#contact h2{margin-bottom:20px}
+#contact p{font-size:clamp(18px,1.6vw,24px)}
+#contact .muted{color:rgb(255 255 255 / 72%)}
+#contact .kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:760px;margin:56px auto 0;padding:0;list-style:none}
+#contact .kinds em{display:block;color:#dbb36a;font:inherit;font-size:14px;margin-top:18px}
+#contact .kinds button:focus-visible{outline-color:#dbb36a}
+#contact [role="status"]{margin-top:16px;color:#dbb36a;font-size:16px}
+#contact .kinds button{width:100%;height:100%;padding:30px 20px;border-radius:22px;background:#1a1a1c;border:1px solid rgb(255 255 255 / 8%);text-align:left}
+#contact .kinds b{display:block;font-size:20px;margin-bottom:8px}
+#contact .kinds span{display:block;font-size:15px;color:rgb(255 255 255 / 62%)}
+#contact .kinds i{display:block;width:28px;height:2px;background:#dbb36a;margin-bottom:22px}
+#contact .pill{margin:48px 0 12px;padding:18px 32px;font-size:18px;background:white;color:#111}
+#contact small{display:block;font-size:15px;color:rgb(255 255 255 / 60%)}
+footer .wrap{padding-block:34px;font-size:14px}
+dialog{border:none;border-radius:20px;background:#111;color:white;width:min(92%,960px);padding:12px;text-align:right}
+dialog::backdrop{background:#000b}
+.row[aria-current="true"] button{color:var(--gold);font-weight:750}
+dialog button{padding:8px 12px}
+#gallery{padding-top:0}
+#photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 20px}
+#photos button{padding:0;text-align:left;align-self:start;font-size:15px;font-weight:650;overflow-wrap:anywhere}
+#photos span{display:block;aspect-ratio:4/5;overflow:hidden;border-radius:20px;background:var(--gray);margin-bottom:10px}
+#photos span{position:relative}
+#photos span:after{content:"";position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;background:linear-gradient(#222,#222) center/14px 2px no-repeat,linear-gradient(#222,#222) center/2px 14px no-repeat,#fff;box-shadow:0 3px 16px #0003;opacity:0;transition:opacity .2s}
+#photos button:is(:hover,:focus-visible) span:after{opacity:1}
+#photos button:is(:hover,:focus-visible){color:var(--gold)}
+#photos img{display:block;width:100%;height:100%;object-fit:cover}
+#photos small{display:block;color:var(--muted);font-weight:500}
+#photos button[hidden]{display:none}
+#photos-more{display:flex;flex-direction:column;align-items:center;gap:10px;margin:44px auto 0;padding:0;border:0;background:none;color:var(--muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+#photos-more .plus{position:relative;display:block;width:52px;height:52px;border-radius:50%;border:1px solid #d2d2d7;background:#fff;transition:transform .35s ease,background .2s,border-color .2s}
+#photos-more .plus::before,#photos-more .plus::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;margin:-1px 0 0 -9px;border-radius:2px;background:#1d1d1f}
+#photos-more .plus::after{transform:rotate(90deg)}
+#photos-more:hover .plus{background:#f5f5f7;border-color:#1d1d1f}
+#photos-more:hover small{color:#1d1d1f}
+#photos-more[aria-expanded="true"] .plus{transform:rotate(45deg)}
+#photos-more small{font-size:13px;transition:color .2s}
+@media (prefers-reduced-motion: reduce){#photos-more .plus{transition:none}}
+html:has(#viewer[open]){overflow:hidden}
+#viewer{width:94vw;border:0;padding:0;background:transparent;color:white;max-width:100%;max-height:100%;overflow:visible}
+#viewer::backdrop{background:rgba(0,0,0,.93)}
+#viewer img{display:block;margin:auto;max-width:94vw;max-height:72vh;max-height:72dvh}
+#viewer p{text-align:center;margin-top:12px;font-size:15px;max-width:94vw}
+#viewer button{padding:0;position:fixed;top:50%;left:2vw;width:46px;height:46px;border-radius:50%;background:#111a;font-size:26px;transform:translateY(-50%)}
+#viewer button:first-child,#viewer button:last-of-type{left:auto;right:2vw}
+#viewer button:first-child{top:10px;transform:none}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+#photos img{transition:transform .3s}
+#photos button:is(:hover,:focus-visible) img{transform:scale(1.06)}
+}
+@media(prefers-reduced-motion:no-preference){
+.wait{opacity:0;transform:translateY(20px)}
+.reveal{transition:opacity .5s ease-out,transform .5s ease-out}
+.wait:focus-within{opacity:1;transform:none}
+}
+@media(max-width:960px){
+#photos{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero .pill{padding:13px 19px;font-size:15px}
+}
+@media(max-width:740px){
+.stage{height:85vh;height:85svh;min-height:460px}
+.stage-poster{position:relative;top:auto;right:auto;transform:none;width:84%;height:auto;min-height:0;align-self:center;flex:1;grid-template-rows:minmax(0,1fr)}
+.stage-slide{padding-top:28px}
+.stage-poster+.wrap{padding:24px 0 84px;flex:none}
+.stage h2{font-size:clamp(32px,9vw,36px)}
+.bio dl>div{grid-template-columns:1fr;gap:10px}
+:root{--bar:58px;--space:86px}
+.wrap{width:88%}
+#photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+#photos button{font-size:14px}
+#toggle{display:grid;place-content:center;gap:6px;width:44px;height:44px;margin-right:-10px}
+#toggle:before,#toggle:after{content:"";width:22px;height:2px;background:currentColor}
+#toggle[aria-expanded=true]:before{transform:translateY(4px) rotate(45deg)}
+#toggle[aria-expanded=true]:after{transform:translateY(-4px) rotate(-45deg)}
+body.menu-open{overflow:hidden}
+body.menu-open .bar>.brand,#toggle[aria-expanded=true]{position:relative;z-index:1;color:#1d1d1f}
+nav{display:none;position:absolute;inset:0;height:100vh;height:100dvh;overflow-y:auto;overscroll-behavior:contain;background:#fff;color:#1d1d1f;padding:calc(var(--bar) + 24px) 6% 28px;font-size:clamp(28px,8vw,32px);font-weight:800;align-content:start;justify-content:stretch;text-align:left;gap:4px}
+.dark nav [aria-current],.dark nav a:hover{color:var(--gold)}
+#toggle[aria-expanded=true]+nav{display:grid}
+.portrait{position:relative;width:100%;height:min(105vw,590px)}
+.portrait:after{background:linear-gradient(0deg,#070708,transparent 38%)}
+.hero .wrap{min-height:0;padding:0 0 58px;margin-top:-44px}
+h1{font-size:14.5vw;margin:12px 0 20px}
+.name{font-size:clamp(17px,5vw,21px);gap:4px 10px}
+.name a{font-size:14px}
+.tag{font-size:15px}
+.actions{margin-top:24px;gap:10px}
+.hero .pill{padding:12px 16px}
+h2{font-size:clamp(36px,10vw,58px);margin-bottom:36px}
+.row{grid-template-columns:1fr auto;gap:5px 12px}
+.row>div{grid-column:1/-1}
+.row>span:last-child{grid-area:1/2}
+.row>span{font-size:15px;color:#606064}
+footer .wrap{font-size:13px;flex-wrap:wrap;gap:8px 16px}
+.featured{margin:32px 0 40px}
+#featured-play,.featured iframe{border-radius:16px}
+.play-icon{width:64px;height:64px;margin:-32px 0 0 -32px}
+.play-icon:after{left:26px;top:20px;border-width:12px 0 12px 20px}
+.video-links{flex-direction:column}
+#contact .kinds{grid-template-columns:1fr;gap:10px;margin-top:40px}
+#contact .kinds em{margin:0 0 0 auto}
+#contact .kinds button{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;padding:20px 22px}
+#contact .kinds i{display:none}
+#contact .kinds b{margin:0;font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+#biography a{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+#biography a:hover{color:var(--gold)}
+#proposal{display:none}
+@media(max-width:740px){
+  :root{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+  body:not(.menu-open) #proposal:not([hidden]){display:flex;align-items:center;gap:14px;position:fixed;z-index:4;right:6%;bottom:calc(16px + env(safe-area-inset-bottom));padding:12px 20px;background:#edcb8c;color:#181511;font-size:16px;font-weight:700;border-radius:32px;box-shadow:0 4px 20px #0003}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="dark">
+<div class="wrap bar">
+<a class="brand" href="#home">YOOBONE<span>.</span></a>
+<button id="toggle" aria-label="메뉴" aria-expanded="false" aria-controls="menu"></button>
+<nav id="menu" aria-label="주요 메뉴">
+<a href="#home" aria-current="location">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#repertoire">REPERTOIRE</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</div>
+</header>
+<a id="proposal" href="#contact" hidden>연주 제안 <span aria-hidden="true">↓</span></a>
+<main id="main">
+<section id="home" class="hero">
+<div class="portrait"><img src="images/profile.jpg" alt="검은 정장을 입고 트롬본을 든 유승민" width="1440" height="1800" fetchpriority="high"></div>
+<div class="wrap">
+<p class="label">Trombonist</p>
+<h1>SEUNG <span>MIN YOO</span></h1>
+<p class="name">트롬본 연주자 유승민</p>
+<p class="tag">한국예술종합학교 음악원 기악과 <span id="grade"></span></p>
+<p class="highlights"></p>
+<div class="actions"><a class="pill" href="#repertoire">레퍼토리 보기</a><a class="pill outline" href="#contact">연주 제안하기</a></div>
+</div>
+</section>
+<section id="about">
+<div class="bio section"><div class="wrap">
+<p class="label">ABOUT</p><h2>유승민 <small>Trombone</small></h2>
+<dl id="biography" class="split"></dl></div></div>
+</section>
+<section class="stage" id="stage" aria-roledescription="carousel" aria-label="무대 기록" tabindex="0">
+<div id="stage-slides"></div>
+<div class="stage-controls">
+<button class="stage-arrow" aria-label="이전 공연">‹</button>
+<div class="stage-dots"></div>
+<button class="stage-arrow" aria-label="다음 공연">›</button>
+<button class="stage-arrow" id="stage-play" aria-label="자동 넘김 정지">❚❚</button>
+</div>
+<div class="sr-only" aria-live="polite" aria-atomic="true" id="stage-status"></div>
+</section>
+<section class="wrap section" id="repertoire">
+<p class="label">REPERTOIRE</p><h2>연주곡</h2>
+<figure class="featured">
+<button type="button" id="featured-play" aria-label="대표 영상 재생: Larsson, Concertino for Trombone, Op. 45 No. 7"><img src="images/featured_larsson.jpg" alt="" width="720" height="354" loading="lazy"><span class="play-icon" aria-hidden="true"></span></button>
+<figcaption><span class="label">대표 영상</span><b>Lars-Erik Larsson — Concertino for Trombone, Op. 45 No. 7</b><small>2025학년도 한예종 입시 실기 · 피아노와 함께</small></figcaption>
+</figure>
+<div id="works" role="list"></div>
+<p class="video-links"><a class="link youtube">YouTube 채널에서 영상 보기 ↗</a><a class="link instagram">Instagram에서 연주 영상 보기 ↗</a></p>
+</section>
+<section class="wrap section" id="gallery">
+<p class="label">GALLERY</p><h2>사진첩</h2>
+<div id="photos"></div>
+<dialog id="viewer" aria-label="사진 크게 보기">
+<button aria-label="닫기" autofocus>×</button>
+<button aria-label="이전 사진">←</button>
+<img alt="">
+<button aria-label="다음 사진">→</button>
+<p aria-live="polite"></p>
+</dialog>
+</section>
+<section class="section" id="contact"><div class="wrap">
+<p class="label">CONTACT</p><h2>연주 제안</h2>
+<p class="muted">실내악·연주회·녹음 제안은 DM으로 부탁드립니다.</p>
+<ul class="kinds">
+<li><button type="button"><i></i><b>실내악</b><span>앙상블</span><em>문구 복사</em></button></li>
+<li><button type="button"><i></i><b>연주회</b><span>객원·협연</span><em>문구 복사</em></button></li>
+<li><button type="button"><i></i><b>녹음</b><span>레코딩</span><em>문구 복사</em></button></li>
+</ul>
+<div id="copy-status" role="status"></div>
+<a class="pill" href="https://www.instagram.com/y_s_min1225/">Instagram 프로필 열기 ↗</a>
+<small class="muted">@y_s_min1225</small>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> YOOBONE · 유승민</span><a class="instagram" href="https://www.instagram.com/y_s_min1225/">Instagram ↗</a></div></footer>
+<script>
+// 연락처, 레퍼토리, 공연 정보는 여기만 고치면 됩니다.
+// email을 비워 두면 Instagram으로 연결됩니다. youtubeId에 영상 ID를 넣으면 재생 버튼이 나타납니다.
+const SITE = { email: "", instagram: "y_s_min1225", videoInstagram: "yoo._bone1225", youtube: "yoobone" }; // instagram: 연락(DM)용, videoInstagram: 연주 영상 계정
+// 한예종 입학년도: 학년은 매년 3월에 자동으로 올라감 (2026년 2학년 → 2027년 3월부터 3학년)
+const KARTS_ENTRY_YEAR = 2025;
+const kartsGrade = (()=>{ const d=new Date(); const g=d.getFullYear()-KARTS_ENTRY_YEAR+(d.getMonth()>=2?1:0); return Math.min(4,Math.max(1,g)); })();
+document.getElementById("grade").textContent=kartsGrade+"학년";
+const BIO = {
+  education: ["문창고등학교 졸업", "대구예담학교 위탁교육 (고3)", "한국예술종합학교 음악원 기악과 "+kartsGrade+"학년 재학"],
+  programs: ["Los Angeles Brass Academy 참여"],
+  ensembles: ["SKY BRASS 단원 — 서울대·한예종·연세대 연합 금관 앙상블"],
+  // 오디션·장학: year 를 채우면 날짜 칸에 표시됨 (연도 확인 필요)
+  selections: [
+    { year:"2026", title:"금호영아티스트" },
+    { year:"2026", title:"현대차 정몽구 재단 장학생" }
+  ],
+  // 콩쿠르 입상: year(예 2024), title(대회명), prize(예 2위) 를 채우면 자동으로 표시됨
+  awards: [
+    { year:"2026", title:"제45회 해외파견콩쿠르 (한국음악협회 주최)", prize:"2위" },
+    { year:"", title:"", prize:"" },
+    { year:"", title:"", prize:"" },
+    { year:"", title:"", prize:"" }
+  ],
+  performances: [
+    { year:"2026.01", title:"SKY BRASS 연주회, 서울대학교 음악대학 콘서트홀" },
+    { year:"2025.02", title:"듀오 리사이틀 · 트롬본 정현빈과 함께 · 스테이지 M" },
+    { year:"2024", title:"공연실습 — Grøndahl 트롬본 협주곡 협연" }
+  ],
+  // 언론·인터뷰: url 이 있으면 제목이 링크가 됨
+  press: [
+    { year:"2025", title:"내일교육 1171호 인터뷰 — 「고1 때 시작한 음대 입시 치열한 연습으로 실기의 벽 돌파」", url:"https://naeiledu.co.kr/32493" }
+  ]
+};
+const VIDEOS = [
+  { youtubeId:"", composer:"Launy Grøndahl", title:"Concerto for Trombone", movement:"II. Quasi una leggenda", year:2025, note:"" },
+  { youtubeId:"", composer:"Launy Grøndahl", title:"Concerto for Trombone", movement:"I. Moderato assai ma molto maestoso", year:2024, note:"공연실습" },
+  { youtubeId:"", composer:"Ferdinand David", title:"Concertino in E-flat Major, Op. 4", movement:"III. Allegro maestoso", year:2024, note:"" },
+  { youtubeId:"", composer:"윤학주 곡 · 허림 시", title:"마중", movement:"", year:2024, note:"피아노와 함께" },
+  { youtubeId:"", composer:"Giuseppe Verdi", title:"Nabucco Overture", movement:"", year:2026, note:"저음 금관 파트" },
+  { youtubeId:"", composer:"Maurice Ravel", title:"Boléro", movement:"", year:2025, note:"" },
+  { youtubeId:"IDePP07auMU", composer:"Lars-Erik Larsson", title:"Concertino for Trombone, Op. 45 No. 7", movement:"", year:2024, note:"2025학년도 한예종 입시 실기곡" },
+  { youtubeId:"", composer:"Georg Philipp Telemann", title:"12 Fantasias for Solo", movement:"", year:2024, note:"2025학년도 한예종 입시 실기곡" },
+  { youtubeId:"l7R2BFwRqgY", composer:"", title:"무대 연주", movement:"", year:2026, note:"야외 무대" },
+  { youtubeId:"rDRjweBtiOE", composer:"", title:"오케스트라 연주", movement:"", year:2026, note:"" },
+  { youtubeId:"WJmyucXM1us", composer:"", title:"듀오 리사이틀", movement:"", year:2025, note:"트롬본 정현빈과 함께 · 스테이지 M · 녹음" },
+  { youtubeId:"-l4X8dxKXLA", composer:"Hector Berlioz", title:"Symphonie fantastique", movement:"트롬본 발췌", year:2025, note:"연습" },
+  { youtubeId:"zPRr1IK1wFo", composer:"", title:"Ricochet", movement:"", year:2025, note:"녹음" }
+];
+const GALLERY = [
+  // 앞의 4장만 처음에 보이고, 나머지는 "사진 더 보기"를 누르면 펼쳐짐 (GALLERY_SHOW 로 개수 조절)
+  { src:"images/gallery_01_stage_solo.jpg", caption:"독주", date:"2026.01" },
+  { src:"images/gallery_02_lowbrass_hall.jpg", caption:"콘서트홀 · 저음 금관 파트", date:"2026.01" },
+  { src:"images/gallery_03_recital_grondahl.jpg", caption:"Grøndahl 협주곡 · 피아노와 함께", date:"2024.08" },
+  { src:"images/gallery_07_majung_stage.jpg", caption:"〈마중〉 연주", date:"2024.07" },
+  { src:"images/gallery_04_brass_rehearsal.jpg", caption:"금관 리허설", date:"2026.04" },
+  { src:"images/gallery_06_david_concertino.jpg", caption:"David Concertino 연습", date:"2024.06" },
+  { src:"images/gallery_08_mouthpiece_warmup.jpg", caption:"마우스피스 워밍업", date:"2024.06" }
+];
+const GALLERY_SHOW = 4;
+// 날짜는 YYYY-MM-DD 형식으로 입력하세요.
+const STAGE = [
+  { label:"2026.01", title:"SKY BRASS", sub:"서울대학교 음악대학 콘서트홀", img:"images/poster_sky_brass.jpg", type:"poster", alt:"SKY BRASS 공연 포스터" },
+  { label:"2025.02", title:"Duo Recital", sub:"트롬본 정현빈과 함께 · 스테이지 M", img:"images/poster_duo_recital.jpg", type:"poster", alt:"듀오 리사이틀 포스터" },
+  { label:"2024 · 공연실습", title:"L. Grøndahl", sub:"Trombone Concerto", img:"images/gallery_03_recital_grondahl.jpg", type:"photo", alt:"리사이틀홀 무대에서 피아노와 함께 Grøndahl 협주곡을 연주하는 유승민" }
+];
+
+const $ = selector => document.querySelector(selector);
+function add(parent, tag, text="", style=""){
+  const node=document.createElement(tag);
+  node.textContent=text;
+  node.className=style;
+  parent.append(node);
+  return node;
+}
+function addBioGroup(label, entries){
+  if(!entries.length) return;
+  const group=add($("#biography"),"div");
+  add(group,"dt",label);
+  const list=add(add(group,"dd"),"ul");
+  for(const entry of entries){
+    if(typeof entry==="string"){
+      add(list,"li",entry);
+      continue;
+    }
+    const item=add(list,"li","","dated");
+    add(item,"span",entry.year,"date");
+    const title=entry.url?add(item,"a",entry.title+" ↗"):add(item,"span",entry.title);
+    if(entry.url){ title.href=entry.url; title.target="_blank"; title.rel="noopener noreferrer"; }
+    if(entry.prize) add(title,"span",entry.prize,"prize");
+  }
+}
+const titled=entries=>(entries ?? []).filter(entry=>entry?.title?.trim());
+const selections=titled(BIO.selections), awards=titled(BIO.awards);
+selections.forEach(({year,title},i)=>{
+  const prefix=year && year!==selections[i-1]?.year ? year+" " : "";
+  add($(".highlights"),"span",prefix+title);
+});
+for(const {title,prize} of awards){
+  add($(".highlights"),"span",[title.split("(")[0].trim(),prize].filter(Boolean).join(" "));
+}
+addBioGroup("선정",selections);
+addBioGroup("수상",awards);
+addBioGroup("주요 연주",BIO.performances);
+addBioGroup("앙상블",BIO.ensembles);
+addBioGroup("교육 프로그램",BIO.programs);
+addBioGroup("학력",BIO.education);
+addBioGroup("인터뷰",titled(BIO.press));
+
+function external(link,url){
+  link.href=url;
+  link.target="_blank";
+  link.rel="noopener noreferrer";
+}
+const viewer=$("#viewer");
+const [dismiss,previous,next]=viewer.querySelectorAll("button");
+let photoIndex=0;
+function showPhoto(index){
+  photoIndex=(index+GALLERY.length)%GALLERY.length;
+  const {src,caption,date}=GALLERY[photoIndex];
+  const image=viewer.querySelector("img");
+  image.alt=caption;
+  image.src=src;
+  viewer.querySelector("p").textContent=caption+" · "+date;
+}
+GALLERY.forEach(({src,caption,date},index)=>{
+  const button=add($("#photos"),"button");
+  button.setAttribute("aria-label",caption+" 크게 보기");
+  const image=add(add(button,"span"),"img");
+  image.loading="lazy";
+  image.alt=caption;
+  image.src=src;
+  button.append(caption);
+  add(button,"small",date);
+  button.onclick=()=>{showPhoto(index);viewer.showModal()};
+  if(index>=GALLERY_SHOW) button.hidden=true;
+});
+if(GALLERY.length>GALLERY_SHOW){
+  const rest=GALLERY.length-GALLERY_SHOW;
+  const more=document.createElement("button");
+  more.id="photos-more";
+  more.type="button";
+  more.setAttribute("aria-expanded","false");
+  more.setAttribute("aria-controls","photos");
+  const label=n=>"사진 "+n+"장 더 보기";
+  more.setAttribute("aria-label",label(rest));
+  more.innerHTML='<span class="plus" aria-hidden="true"></span><small aria-hidden="true">'+label(rest)+'</small>';
+  $("#photos").after(more);
+  more.onclick=()=>{
+    const open=more.getAttribute("aria-expanded")!=="true";
+    [...$("#photos").children].forEach((el,i)=>{ if(i>=GALLERY_SHOW) el.hidden=!open; });
+    more.setAttribute("aria-expanded",String(open));
+    more.setAttribute("aria-label",open?"사진 접기":label(rest));
+    more.querySelector("small").textContent=open?"사진 접기":label(rest);
+    (open ? $("#photos").children[GALLERY_SHOW] : more).focus();
+  };
+}
+dismiss.onclick=()=>viewer.close();
+previous.onclick=()=>showPhoto(photoIndex-1);
+next.onclick=()=>showPhoto(photoIndex+1);
+viewer.onclick=e=>{if(e.target===viewer) viewer.close()};
+viewer.onkeydown=e=>{
+  if(e.key==="ArrowLeft") showPhoto(photoIndex-1);
+  if(e.key==="ArrowRight") showPhoto(photoIndex+1);
+};
+const instagram="https://www.instagram.com/"+SITE.instagram+"/";
+const contact=$("#contact .pill");
+if(SITE.email){
+  $("#contact .muted").textContent=$("#contact .muted").textContent.replace("DM으로","메일로");
+  contact.href="mailto:"+SITE.email;
+  contact.textContent="메일 보내기";
+}else external(contact,instagram);
+$("#contact small").textContent="@"+SITE.instagram;
+external($("footer .instagram"),instagram);
+$("footer .instagram").textContent="연주 제안 · @"+SITE.instagram+" ↗";
+external($("#repertoire .instagram"),"https://www.instagram.com/"+SITE.videoInstagram+"/");
+for(const card of document.querySelectorAll("#contact .kinds button")){
+  card.onclick=async()=>{
+    const kind=card.querySelector("b").textContent;
+    const status=$("#copy-status");
+    status.textContent="";
+    try{
+      await navigator.clipboard.writeText(`안녕하세요, 유승민 님. ${kind} 제안드립니다.\n· 일시:\n· 장소:\n· 곡목/편성:\n· 연락처:`);
+      status.textContent="제안 문구를 복사했어요. Instagram DM에 붙여넣어 보내 주세요.";
+    }catch{
+      status.textContent="복사가 안 되면 위 항목을 DM에 적어 주세요.";
+    }
+  };
+}
+const featured=$(".featured");
+function playVideo(v,row,scroll){
+  const title=(v.composer?v.composer+" — ":"")+v.title+(v.movement?", "+v.movement:"");
+  if(location.protocol==="file:"){ window.open("https://www.youtube.com/watch?v="+encodeURIComponent(v.youtubeId),"_blank","noopener"); return; }
+  const frame=document.createElement("iframe");
+  frame.title=title;
+  frame.referrerPolicy="strict-origin-when-cross-origin";
+  frame.allow="autoplay; fullscreen";
+  frame.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(v.youtubeId)+"?autoplay=1";
+  featured.querySelector("button,iframe").replaceWith(frame);
+  featured.querySelector("figcaption .label").textContent=v.youtubeId==="IDePP07auMU"?"대표 영상":"재생 중";
+  featured.querySelector("figcaption b").textContent=title;
+  featured.querySelector("figcaption small").textContent=[v.note,v.year].filter(Boolean).join(" · ");
+  const previous=$('#works [aria-current="true"]');
+  if(previous){
+    previous.removeAttribute("aria-current");
+    previous.querySelector("button").textContent="▶ 재생";
+  }
+  row.setAttribute("aria-current","true");
+  row.querySelector("button").textContent="▶ 재생 중";
+  if(scroll) featured.scrollIntoView({
+    block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"
+  });
+}
+if(SITE.youtube) external($("#repertoire .youtube"),"https://www.youtube.com/@"+SITE.youtube); else $("#repertoire .youtube").remove();
+for(const v of VIDEOS){
+  const row=add($("#works"),"div","","row");
+  row.setAttribute("role","listitem");
+  add(row,"span",v.composer);
+  const work=add(row,"div");
+  add(work,"strong",v.title);
+  if(v.movement) add(work,"small",v.movement);
+  if(v.note) add(work,"small",v.note);
+  if(v.youtubeId){
+    const play=add(work,"button","▶ 재생","label");
+    play.setAttribute("aria-label",v.title+" "+v.movement+" 재생");
+    play.onclick=()=>playVideo(v,row,true);
+    if(v.youtubeId==="IDePP07auMU") $("#featured-play").onclick=()=>playVideo(v,row,false);
+  }
+  add(row,"span",v.year);
+}
+$("#year").textContent=new Intl.DateTimeFormat("sv-SE",{year:"numeric",timeZone:"Asia/Seoul"}).format(new Date());
+const toggle=$("#toggle"), header=$("header");
+function setMenu(open){
+  toggle.setAttribute("aria-expanded",String(open));
+  document.body.classList.toggle("menu-open",open);
+}
+const closeMenu=()=>setMenu(false);
+toggle.onclick=()=>setMenu(toggle.getAttribute("aria-expanded")!=="true");
+document.addEventListener("click",e=>{if(!toggle.contains(e.target) && (!header.contains(e.target) || e.target.closest("a"))) closeMenu()});
+document.addEventListener("focusin",e=>{if(!header.contains(e.target)) closeMenu()});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape" && toggle.getAttribute("aria-expanded")==="true"){closeMenu();toggle.focus()}
+});
+const links=Array.from(document.querySelectorAll("nav a"));
+function initStage(){
+  const stage=$("#stage"), motion=matchMedia("(prefers-reduced-motion: reduce)");
+  let current=0, timer, touch=null, hovering=false;
+  const play=$("#stage-play");
+  let visible=!("IntersectionObserver" in window), paused=motion.matches;
+  function setPaused(value){
+    paused=value;
+    play.textContent=paused?"▶":"❚❚";
+    play.setAttribute("aria-label",paused?"자동 넘김 재생":"자동 넘김 정지");
+    schedule();
+  }
+  play.onclick=()=>setPaused(!paused);
+  const items=STAGE.map((data,i)=>{
+    const slide=add($("#stage-slides"),"div","","stage-slide");
+    slide.setAttribute("role","group");
+    slide.setAttribute("aria-label",(i+1)+" / "+STAGE.length);
+    if(data.type==="poster"){
+      const back=add(slide,"img","","stage-back");
+      back.alt="";
+      if(i) back.loading="lazy";
+      back.src=data.img;
+    }
+    const img=data.type==="poster"
+      ? add(add(slide,"div","","stage-poster"),"img")
+      : add(slide,"img","","stage-photo");
+    img.alt=data.alt;
+    if(i) img.loading="lazy";
+    img.src=data.img;
+    const caption=add(slide,"div","","wrap");
+    add(caption,"p",data.label,"label");
+    add(caption,"h2",data.title);
+    add(caption,"p",data.sub);
+    const dot=add($(".stage-dots"),"button");
+    dot.setAttribute("aria-label",data.title+" 보기");
+    add(dot,"span");
+    dot.onclick=()=>show(i);
+    return {slide,dot};
+  });
+  let progress;
+  function schedule(){
+    clearTimeout(timer);
+    progress?.cancel();
+    if(visible && !paused && !document.hidden && !touch &&
+       (play.matches(":focus") || (!hovering && !stage.matches(":focus-within")))){
+      timer=setTimeout(()=>show(current+1,false),5000);
+      progress=items[current].dot.firstChild.animate?.(
+        [{transform:"scaleX(0)"},{transform:"scaleX(1)"}],{duration:5000,fill:"both"});
+    }
+  }
+  function show(index,manual=true){
+    const next=(index+items.length)%items.length;
+    const direction=index>current?1:-1;
+    items.forEach(({slide,dot},i)=>{
+      const active=i===next;
+      slide.setAttribute("aria-hidden",String(!active));
+      if(active) dot.setAttribute("aria-current","true");
+      else dot.removeAttribute("aria-current");
+      if(next!==current && active){
+        slide.style.transition="none";
+        slide.style.transform="translateX("+direction*100+"%)";
+        void slide.offsetWidth;
+      }
+      slide.style.transition=next!==current && (active || i===current)?"transform .7s ease":"none";
+      slide.style.transform=active?"translateX(0)":"translateX("+(-direction*100)+"%)";
+    });
+    if(manual && next!==current){
+      $("#stage-status").textContent=(next+1)+" / "+items.length+", "+STAGE[next].title;
+    }
+    current=next;
+    schedule();
+  }
+  const [prev,next]=stage.querySelectorAll(".stage-arrow");
+  prev.onclick=()=>show(current-1);
+  next.onclick=()=>show(current+1);
+  stage.onkeydown=e=>{
+    if(e.key!=="ArrowLeft" && e.key!=="ArrowRight") return;
+    e.preventDefault();
+    show(current+(e.key==="ArrowRight"?1:-1));
+  };
+  stage.onpointerenter=e=>{if(e.pointerType==="mouse"){hovering=true;schedule()}};
+  stage.onpointerleave=()=>{hovering=false;schedule()};
+  stage.addEventListener("focusin",schedule);
+  stage.addEventListener("focusout",()=>queueMicrotask(schedule));
+  stage.ontouchstart=e=>{touch=e.touches[0];schedule()};
+  stage.ontouchend=e=>{
+    if(!touch || e.touches.length) return;
+    const end=e.changedTouches[0], dx=end.clientX-touch.clientX, dy=end.clientY-touch.clientY;
+    touch=null;
+    if(Math.abs(dx)>=40 && Math.abs(dx)>Math.abs(dy)) show(current+(dx<0?1:-1));
+    else schedule();
+  };
+  stage.ontouchcancel=()=>{touch=null;schedule()};
+  document.addEventListener("visibilitychange",schedule);
+  motion.addEventListener("change",e=>{if(e.matches) setPaused(true)});
+  if(!visible){
+    new IntersectionObserver(entries=>{
+      visible=entries.at(-1).isIntersecting;
+      schedule();
+    }).observe(stage);
+  }
+  setPaused(paused);
+  show(0,false);
+}
+initStage();
+function updateNav(){
+  const edge=header.offsetHeight+2;
+  const homeBottom=$("#home").getBoundingClientRect().bottom;
+  const contactTop=$("#contact").getBoundingClientRect().top;
+  header.classList.toggle("dark",homeBottom>edge||contactTop<=edge);
+  const controls=$(".stage-controls").getBoundingClientRect();
+  $("#proposal").hidden=homeBottom>edge || contactTop<=innerHeight ||
+    (controls.top<innerHeight && controls.bottom>innerHeight-110);
+  let current=links.filter(a=>$(a.hash).getBoundingClientRect().top<=edge+40).pop()||links[0];
+  if(scrollY+innerHeight>=document.documentElement.scrollHeight-2) current=links.at(-1);
+  if(!current.hasAttribute("aria-current")){
+    $("nav [aria-current]")?.removeAttribute("aria-current");
+    current.setAttribute("aria-current","location");
+  }
+}
+addEventListener("scroll",updateNav,{passive:true});
+addEventListener("resize",()=>{if(innerWidth>740) closeMenu();updateNav()});
+updateNav();
+if("ResizeObserver" in window) new ResizeObserver(updateNav).observe(document.body);
+if("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const observer=new IntersectionObserver(entries=>{
+    for(const entry of entries) if(entry.isIntersecting){
+      entry.target.classList.remove("wait");
+      observer.unobserve(entry.target);
+    }
+  },{threshold:0.12,rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll(".split,#repertoire h2,#gallery h2,#photos button,.row,#contact h2").forEach(el=>{
+    el.classList.add("reveal","wait");
+    observer.observe(el);
+  });
+}
+</script>
+</body>
+</html>
